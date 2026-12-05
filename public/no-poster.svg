@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="450" viewBox="0 0 300 450">
+  <rect width="300" height="450" fill="#e9ecef"/>
+  <g fill="none" stroke="#adb5bd" stroke-width="8" stroke-linejoin="round">
+    <rect x="95" y="160" width="110" height="80" rx="8"/>
+    <path d="M95 182h110M95 218h110M120 160v80M180 160v80"/>
+  </g>
+  <text x="150" y="290" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" fill="#6c757d">Нет постера</text>
+</svg>
